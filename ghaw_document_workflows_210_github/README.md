@@ -12,11 +12,13 @@ This dataset covers 210 documentation-related GitHub Agentic Workflow paths acro
 | [`workflow_lineages.csv`](workflow_lineages.csv) | One row per lineage after linking two within-cohort renames | 208 |
 | [`statistics.csv`](statistics.csv) | Configuration and classification counts overall and by maintenance task | 4,380 |
 | [`history_statistics.csv`](history_statistics.csv) | Path, commit, event, and snapshot counts overall and by maintenance task | 12 |
-| [`snapshots/`](snapshots/) | Original Markdown and per-workflow commit history, organized by maintenance task and workflow ID | 2,507 Markdown files and 210 JSON files |
+| [`snapshots/`](snapshots/) | Original Markdown and per-workflow commit history, organized by maintenance task and workflow name | 2,507 Markdown files and 210 JSON files |
 
 ## Snapshot folders by maintenance task
 
 Each workflow folder contains its pinned and available historical Markdown versions, plus the original archived `history.json`. The snapshot folders use the M1–M11 category names below. The CSV tables retain the study's original bilingual labels.
+
+Workflow folder names use the original titles in `workflow_name`. Titles shared by workflows in the same category include the repository in parentheses. Folder names use a full-width colon where an original title contains a colon. The CSVs retain the original titles and use `workflow_id` as the join key.
 
 | Snapshot folder | `maintenance_task_en` in `workflows.csv` | Workflows |
 | --- | --- | ---: |
