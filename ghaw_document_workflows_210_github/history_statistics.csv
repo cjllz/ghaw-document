@@ -1,0 +1,13 @@
+scope,maintenance_task_en,workflow_paths,events,repository_commits,snapshots_available,snapshots_unavailable,events_added,events_modified,events_renamed,events_first_observed,events_frontmatter_only,events_body_only,events_both,events_non_content,events_unknown
+overall,,210,2509,1545,2507,2,197,2297,15,210,1431,485,381,0,2
+maintenance_task,Documentation Authoring,17,273,207,273,0,17,256,0,17,140,81,35,0,0
+maintenance_task,Documentation Impact Assessment,12,144,139,143,1,10,131,3,12,80,26,25,0,1
+maintenance_task,Documentation Localization,3,22,22,22,0,3,19,0,3,5,8,6,0,0
+maintenance_task,Documentation Quality Review,34,456,304,456,0,30,422,4,34,277,73,72,0,0
+maintenance_task,Documentation Refactoring,11,237,181,237,0,11,226,0,11,146,44,36,0,0
+maintenance_task,Documentation Synchronization,56,447,404,446,1,54,390,3,56,222,113,55,0,1
+maintenance_task,Documentation Validation,19,234,195,234,0,16,215,3,19,148,27,40,0,0
+maintenance_task,Governance Documentation Alignment,4,66,66,66,0,4,62,0,4,33,14,15,0,0
+maintenance_task,Knowledge Resource Curation,17,153,148,153,0,17,136,0,17,78,34,24,0,0
+maintenance_task,Release Documentation Maintenance,33,423,395,423,0,31,390,2,33,271,56,63,0,0
+maintenance_task,Visual Documentation Maintenance,4,54,49,54,0,4,50,0,4,31,9,10,0,0
