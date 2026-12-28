@@ -12,11 +12,11 @@ This dataset covers 210 documentation-related GitHub Agentic Workflow paths acro
 | [`workflow_lineages.csv`](workflow_lineages.csv) | One row per lineage after linking two within-cohort renames | 208 |
 | [`statistics.csv`](statistics.csv) | Configuration and classification counts overall and by maintenance task | 4,380 |
 | [`history_statistics.csv`](history_statistics.csv) | Path, commit, event, and snapshot counts overall and by maintenance task | 12 |
-| [`snapshots/`](snapshots/) | Original Markdown bytes from the archive, organized as `snapshots/<task folder>/<workflow_id>/<commit_sha>.md` | 2,507 files |
+| [`snapshots/`](snapshots/) | Original Markdown and per-workflow commit history, organized by maintenance task and workflow ID | 2,507 Markdown files and 210 JSON files |
 
 ## Snapshot folders by maintenance task
 
-Each workflow folder contains its pinned and available historical Markdown versions. The snapshot folders use the M1–M11 category names below. The CSV tables retain the study's original bilingual labels.
+Each workflow folder contains its pinned and available historical Markdown versions, plus the original archived `history.json`. The snapshot folders use the M1–M11 category names below. The CSV tables retain the study's original bilingual labels.
 
 | Snapshot folder | `maintenance_task_en` in `workflows.csv` | Workflows |
 | --- | --- | ---: |
@@ -37,6 +37,8 @@ Each workflow folder contains its pinned and available historical Markdown versi
 Use `workflow_id` to join the workflow, feature, and history tables. The original `source_key` identifies the repository and path. In the history table, `workflow_id` and `commit_sha` together identify one path event. Use `lineage_id` to join the history and lineage tables, including the two cases where both sides of a rename are in the cohort.
 
 In `workflows.csv`, `snapshot_path` identifies the pinned Markdown in this release. In `workflow_history.csv`, `is_pinned=1` identifies those same 210 files. In both tables, `snapshot_sha256` verifies the exact distributed bytes. `cohort_snapshot_path` and `cohort_snapshot_sha256` retain the original cohort manifest values. The original cohort hashes match after line-ending normalization. Source attribution is available through each row's `source_url`, `commit_url`, and `history_archive_url` as applicable.
+
+Use `history_json_path` in `workflows.csv` to open the archived commit history for a workflow. The JSON's `commits` array contains commit SHAs, timestamps, messages, upstream URLs, and file changes. The JSON preserves the upstream `snapshot_file` values. For local Markdown paths in this release, join `workflow_history.csv` on `workflow_id` and `commit_sha`.
 
 ## Configuration fields
 
