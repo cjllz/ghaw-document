@@ -12,7 +12,25 @@ This dataset covers 210 documentation-related GitHub Agentic Workflow paths acro
 | [`workflow_lineages.csv`](workflow_lineages.csv) | One row per lineage after linking two within-cohort renames | 208 |
 | [`statistics.csv`](statistics.csv) | Configuration and classification counts overall and by maintenance task | 4,380 |
 | [`history_statistics.csv`](history_statistics.csv) | Path, commit, event, and snapshot counts overall and by maintenance task | 12 |
-| [`snapshots/`](snapshots/) | Original Markdown bytes from the archive, organized as `snapshots/<workflow_id>/<commit_sha>.md` | 2,507 files |
+| [`snapshots/`](snapshots/) | Original Markdown bytes from the archive, organized as `snapshots/<task folder>/<workflow_id>/<commit_sha>.md` | 2,507 files |
+
+## Snapshot folders by maintenance task
+
+Each workflow folder contains its pinned and available historical Markdown versions. The snapshot folders use the M1–M11 category names below. The CSV tables retain the study's original bilingual labels.
+
+| Snapshot folder | `maintenance_task_en` in `workflows.csv` | Workflows |
+| --- | --- | ---: |
+| [M1 Release Documentation](snapshots/M1%20Release%20Documentation/) | Release Documentation Maintenance | 33 |
+| [M2 Documentation Synchronization](snapshots/M2%20Documentation%20Synchronization/) | Documentation Synchronization | 56 |
+| [M3 Documentation Impact Analysis](snapshots/M3%20Documentation%20Impact%20Analysis/) | Documentation Impact Assessment | 12 |
+| [M4 Documentation Review](snapshots/M4%20Documentation%20Review/) | Documentation Quality Review | 34 |
+| [M5 Documentation Validation](snapshots/M5%20Documentation%20Validation/) | Documentation Validation | 19 |
+| [M6 Documentation Authoring](snapshots/M6%20Documentation%20Authoring/) | Documentation Authoring | 17 |
+| [M7 Documentation Reorganization](snapshots/M7%20Documentation%20Reorganization/) | Documentation Refactoring | 11 |
+| [M8 Documentation Localization](snapshots/M8%20Documentation%20Localization/) | Documentation Localization | 3 |
+| [M9 Knowledge Base Maintenance](snapshots/M9%20Knowledge%20Base%20Maintenance/) | Knowledge Resource Curation | 17 |
+| [M10 Visual Documentation](snapshots/M10%20Visual%20Documentation/) | Visual Documentation Maintenance | 4 |
+| [M11 Process and Policy Documentation](snapshots/M11%20Process%20and%20Policy%20Documentation/) | Governance Documentation Alignment | 4 |
 
 ## Join keys and source files
 
