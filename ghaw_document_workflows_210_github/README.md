@@ -12,27 +12,27 @@ This dataset covers 210 documentation-related GitHub Agentic Workflow paths acro
 | [`workflow_lineages.csv`](workflow_lineages.csv) | One row per lineage after linking two within-cohort renames | 208 |
 | [`statistics.csv`](statistics.csv) | Configuration and classification counts overall and by maintenance task | 4,380 |
 | [`history_statistics.csv`](history_statistics.csv) | Path, commit, event, and snapshot counts overall and by maintenance task | 12 |
-| [`data/h/`](data/h/) | Original Markdown snapshots and per-workflow commit histories at their GHAW archive paths | 2,507 Markdown files and 210 JSON files |
+| [`data/h/`](data/h/) | Original Markdown snapshots and commit histories grouped by maintenance task | 2,507 Markdown files and 210 JSON files |
 
 ## Snapshot layout
 
-The files under `data/h/` use the same relative directories and file names as the pinned GHAW archive. Each workflow history is at `data/h/<archive-folder>/history.json`. The `snapshot_file` values in that JSON resolve relative to its directory, so the original snapshot names can be used directly.
+The files under `data/h/` are grouped by the primary maintenance task in `workflows.csv`. Each task folder contains the original GHAW archive directories and file names. Each history is at `data/h/<task-folder>/<archive-folder>/history.json`. The `snapshot_file` values in that JSON still resolve relative to its directory.
 
 Use `maintenance_task_en` or `maintenance_task_zh` in `workflows.csv` to filter the 11 study tasks. The workflow and history indexes provide the corresponding archive paths.
 
-| `maintenance_task_en` | Workflows |
-| --- | ---: |
-| Release Documentation Maintenance | 33 |
-| Documentation Synchronization | 56 |
-| Documentation Impact Assessment | 12 |
-| Documentation Quality Review | 34 |
-| Documentation Validation | 19 |
-| Documentation Authoring | 17 |
-| Documentation Refactoring | 11 |
-| Documentation Localization | 3 |
-| Knowledge Resource Curation | 17 |
-| Visual Documentation Maintenance | 4 |
-| Governance Documentation Alignment | 4 |
+| Task folder | `maintenance_task_en` | Workflows |
+| --- | --- | ---: |
+| [M1 Release Documentation](data/h/M1%20Release%20Documentation/) | Release Documentation Maintenance | 33 |
+| [M2 Documentation Synchronization](data/h/M2%20Documentation%20Synchronization/) | Documentation Synchronization | 56 |
+| [M3 Documentation Impact Analysis](data/h/M3%20Documentation%20Impact%20Analysis/) | Documentation Impact Assessment | 12 |
+| [M4 Documentation Review](data/h/M4%20Documentation%20Review/) | Documentation Quality Review | 34 |
+| [M5 Documentation Validation](data/h/M5%20Documentation%20Validation/) | Documentation Validation | 19 |
+| [M6 Documentation Authoring](data/h/M6%20Documentation%20Authoring/) | Documentation Authoring | 17 |
+| [M7 Documentation Reorganization](data/h/M7%20Documentation%20Reorganization/) | Documentation Refactoring | 11 |
+| [M8 Documentation Localization](data/h/M8%20Documentation%20Localization/) | Documentation Localization | 3 |
+| [M9 Knowledge Base Maintenance](data/h/M9%20Knowledge%20Base%20Maintenance/) | Knowledge Resource Curation | 17 |
+| [M10 Visual Documentation](data/h/M10%20Visual%20Documentation/) | Visual Documentation Maintenance | 4 |
+| [M11 Process and Policy Documentation](data/h/M11%20Process%20and%20Policy%20Documentation/) | Governance Documentation Alignment | 4 |
 
 ## Join keys and source files
 
